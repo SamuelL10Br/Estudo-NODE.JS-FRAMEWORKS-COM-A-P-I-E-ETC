@@ -1,0 +1,12 @@
+{
+  "name": "descomplica-estudo-nodejs",
+  "version": "1.0.0",
+  "main": "criacaodeservidornodeV0.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Samuel",
+  "license": "ISC",
+  "description": "",
+  "type": "module"
+}
